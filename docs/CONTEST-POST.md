@@ -5,19 +5,18 @@
 | 参赛赛道 | StudyHack（学习科研） |
 | 作品名称 | 说说拾词（说说英语 × 拾词 融合） |
 | 作品链接 | https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone （免登录、免密钥） |
-| 参赛方式 | 【待填：个人 / 团队】 |
-| Qoder 账号 | 【待填：账号名】（ID：【待填】） |
-| 天池账号 | 【待填：nick】 |
-| 团队名称 / ID | 【待填；个人填"无"】 |
+| 参赛方式 | 个人 |
+| Qoder 账号 | aliyun-1786535750867988（ID：1786535750867988） |
+| 天池账号 | aliyun-1786535750867988 |
+| 团队名称 / ID | 无（个人参赛） |
 | 开发工具 | Qoder CN |
 | 部署平台 | Qoder Sites |
 | 源码 | https://github.com/EthanCherry/shuoshuo-shici （public） |
 
 ## 一、自我介绍
 
-【待填：姓名 / 学校 / 专业 / 年级】
-做过两个原型：AI 英语对话「说说英语」、查词攒词「拾词」。这次用 Qoder 把它们合成一个产品。
-分工：【待填：团队写分工；个人写"我负责产品决策与验收，Qoder 负责调研、实现、测试与部署"】
+Ethan Zhang，南方某大学电子信息硕士生。做过两个原型：AI 英语对话「说说英语」、查词攒词「拾词」。这次用 Qoder 把它们合成一个产品。
+个人参赛、全程 vibe coding：我负责 idea、产品决策与验收，Qoder 负责调研、实现、测试与部署。
 
 ## 二、作品是什么
 
@@ -55,7 +54,7 @@
 3. **界面**：简约风 →「灰石」→ 按我的色卡换沙色；首屏=对话，两个长按按钮（粤语 / 中英夹杂英语）。
 4. **记忆**：MemGPT 思路落地四层——今日全量 / 跨天压缩 / 过去回溯 / 画像；界面明示"记忆用了哪层"。
 5. **错句闭环**：整理时产出习惯标签（英：逐字直译/搭配/语序/语气；粤：普通话句式/语气词/字母代字），原句入册、习惯 Top3、二选一测验 + 间隔重排；纯逻辑独立模块便于测试。
-6. **测试**：node:test **53 项全过**（接口安全 / 记忆 / 演示引擎 / 错句闭环），日志见仓库 `docs/evidence/tests-53-pass.txt`。
+6. **测试**：node:test **54 项全过**（接口安全 / 记忆 / 演示引擎 / 错句闭环），日志见仓库 `docs/evidence/tests-54-pass.txt`。
 7. **部署**：无 key 演示引擎 + Qoder Sites 公开发布；公网与局域网双链路实测、控制台 0 报错。
 8. **开源**：public 仓库 + README + 备份导出/导入；密钥不入库。
 
@@ -63,33 +62,30 @@
 
 ## 六、截图与凭证
 
-作品 7 张（仓库 `docs/screenshots/`，发帖时上传论坛替换为论坛图链）：
+作品 8 张（图链指向 public 仓库，发帖可直接显示）：
 
-1. `01-home-demo.png` 首屏 + 演示横幅 + 示例
-2. `02-confirm-en.png` 英语整理确认
-3. `03-reply-vocab-en.png` 英语回复 + 生词
-4. `04-confirm-yue-jyutping.png` 粤语确认 + 粤拼
-5. `05-bilingual-conversation.png` 英粤连续对话
-6. `06-memory-profile.png` 记忆面板 + 画像
-7. `07-review.png` 复习闭环
+1. 首屏 + 演示横幅 + 示例
+   ![首屏](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/01-home-demo.png)
+2. 英语整理确认 + 习惯标签
+   ![英语整理确认](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/02-confirm-en.png)
+3. 英语回复 + 生词一键攒
+   ![英语回复与生词](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/03-reply-vocab-en.png)
+4. 粤语确认 + 粤拼 + 习惯标签
+   ![粤语确认与粤拼](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/04-confirm-yue-jyutping.png)
+5. 英粤连续对话
+   ![英粤连续对话](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/05-bilingual-conversation.png)
+6. 记忆面板 + 用户画像
+   ![记忆面板与画像](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/06-memory-profile.png)
+7. 足迹 · 近 7 天中式习惯 Top3
+   ![中式习惯档案](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/07-habit-top3.png)
+8. 复习 · 错句回放用自己的原句出题
+   ![错句回放出题](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/08-review-pair-quiz.png)
 
 过程凭证：
-- 测试日志：https://github.com/EthanCherry/shuoshuo-shici/blob/main/docs/evidence/tests-53-pass.txt
+
+- 测试日志（54 项全过）：https://github.com/EthanCherry/shuoshuo-shici/blob/main/docs/evidence/tests-54-pass.txt
 - 提交历史：https://github.com/EthanCherry/shuoshuo-shici/commits/main
-- 过程截图待补：GitHub 仓库页、错句回放界面
-
-## 可选：社交分享
-
-【待填：链接；标题带"2026 Qoder 高校创造力大赛"】
-
----
-
-## 附：内部 checklist（发帖时删除本节）
-
-- [ ] 报名 + 组队（StudyHack，天池赛事 532536）
-- [ ] 天池实名 + 阿里云大学生认证
-- [ ] 领学生权益
-- [ ] 替换全部【待填】
-- [ ] 上传 7 张截图到论坛并替换图链；补过程截图
-- [ ] **11-30 18:00 前发帖**
-- [ ] （可选）社交分享
+- 错句回放答后揭示（习惯 + 解释 + 你的原句 + 重考间隔）：
+  ![错句回放揭示](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/09-process-pair-reveal.png)
+- GitHub 仓库页（public、README、提交记录）：
+  ![GitHub 仓库页](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/10-process-github-repo.png)
