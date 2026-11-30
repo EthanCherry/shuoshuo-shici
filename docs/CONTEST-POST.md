@@ -1,6 +1,6 @@
 # 天池作品帖 · StudyHack
 
-> 发帖处：天池赛题论坛｜截止 **11-30 18:00**｜替换【待填】后发
+> 发帖处：天池赛题论坛｜截止 **11-30 18:00（今天）**｜替换【待填】后发
 > 标题：【2026 Qoder 高校创造力大赛 · StudyHack】说说拾词：记得住聊天的双语口语搭子
 
 ## 一、我是谁
@@ -9,8 +9,12 @@
 做过两个原型：AI 英语对话「说说英语」、查词攒词「拾词」。这次用 Qoder 合成一个产品。
 
 - 赛道：StudyHack
-- Qoder 账号：【待填】
-- 团队：【待填，1–3 人】
+- 参赛方式：【待填：个人 / 团队】
+- Qoder 账号：【待填：账号名】（ID：【待填】）
+- 天池账号：【待填：nick】
+- 团队：【待填：队名 / ID，1–3 人；个人填"无"】
+- 开发工具：Qoder CN
+- 部署平台：Qoder Sites
 - 作品：https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone （免登录）
 - 源码：https://github.com/EthanCherry/shuoshuo-shici （public）
 
@@ -67,7 +71,10 @@ Qoder：
 6. `06-memory-profile.png` 记忆面板 + 画像
 7. `07-review.png` 复习闭环
 
-Qoder 过程 4–6 张待截：关键会话、测试通过、Sites 发布、GitHub 仓库页。
+Qoder 过程凭证：
+- `docs/evidence/tests-53-pass.txt` 53 项测试全过日志
+- 提交历史：https://github.com/EthanCherry/shuoshuo-shici/commits/main
+- 过程截图待补（需打开内嵌 Browser 面板）：GitHub 仓库页、错句回放界面
 
 ## 可选：社交分享
 
