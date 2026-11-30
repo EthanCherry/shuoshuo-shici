@@ -8,8 +8,8 @@
 
 点示例「蹩脚英语」→「整理表达」→ 勾选发送 → 复习页切「错句回放」，用你自己的原句做二选一。
 
-![首屏：对话 + 演示横幅 + 示例](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/01-home-demo.png)
-![整理确认：地道表达 + 习惯标签](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/02-confirm-en.png)
+![首屏：对话 + 演示横幅 + 示例](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/01-home-demo.png)
+![整理确认：地道表达 + 习惯标签](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/02-confirm-en.png)
 
 ## 核心机制：纠错闭环
 
@@ -21,8 +21,8 @@
 答错        10 分钟后重考；答对间隔 1 / 3 / 7 / 14 / 30 天递增
 ```
 
-![错句回放：答后揭示习惯、解释与你的原句](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/09-process-pair-reveal.png)
-![足迹：中式习惯档案](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/07-habit-top3.png)
+![错句回放：答后揭示习惯、解释与你的原句](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/09-process-pair-reveal.png)
+![足迹：中式习惯档案](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/07-habit-top3.png)
 
 ## 评审速览（参赛凭证）
 

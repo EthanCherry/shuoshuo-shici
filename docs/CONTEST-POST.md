@@ -62,30 +62,30 @@ Ethan Zhang & Cherry Jane，南方大学电子信息和教育技术硕士生。�
 
 ## 六、截图与凭证
 
-作品 8 张（图链指向 public 仓库，发帖可直接显示）：
+作品 8 张（图链在作品公网自有域名，国内网络可直连，发帖可直接显示）：
 
 1. 首屏 + 演示横幅 + 示例
-   ![首屏](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/01-home-demo.png)
+   ![首屏](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/01-home-demo.png)
 2. 英语整理确认 + 习惯标签
-   ![英语整理确认](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/02-confirm-en.png)
+   ![英语整理确认](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/02-confirm-en.png)
 3. 英语回复 + 生词一键攒
-   ![英语回复与生词](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/03-reply-vocab-en.png)
+   ![英语回复与生词](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/03-reply-vocab-en.png)
 4. 粤语确认 + 粤拼 + 习惯标签
-   ![粤语确认与粤拼](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/04-confirm-yue-jyutping.png)
+   ![粤语确认与粤拼](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/04-confirm-yue-jyutping.png)
 5. 英粤连续对话
-   ![英粤连续对话](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/05-bilingual-conversation.png)
+   ![英粤连续对话](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/05-bilingual-conversation.png)
 6. 记忆面板 + 用户画像
-   ![记忆面板与画像](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/06-memory-profile.png)
+   ![记忆面板与画像](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/06-memory-profile.png)
 7. 足迹 · 近 7 天中式习惯 Top3
-   ![中式习惯档案](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/07-habit-top3.png)
+   ![中式习惯档案](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/07-habit-top3.png)
 8. 复习 · 错句回放用自己的原句出题
-   ![错句回放出题](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/08-review-pair-quiz.png)
+   ![错句回放出题](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/08-review-pair-quiz.png)
 
 过程凭证：
 
 - 测试日志（54 项全过）：https://github.com/EthanCherry/shuoshuo-shici/blob/main/docs/evidence/tests-54-pass.txt
 - 提交历史：https://github.com/EthanCherry/shuoshuo-shici/commits/main
 - 错句回放答后揭示（习惯 + 解释 + 你的原句 + 重考间隔）：
-  ![错句回放揭示](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/09-process-pair-reveal.png)
+  ![错句回放揭示](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/09-process-pair-reveal.png)
 - GitHub 仓库页（public、README、提交记录）：
-  ![GitHub 仓库页](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/10-process-github-repo.png)
+  ![GitHub 仓库页](https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone/shots/10-process-github-repo.png)
