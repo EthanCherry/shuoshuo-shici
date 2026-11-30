@@ -1,0 +1,66 @@
+
+> shuoshuo-shici@0.1.0 test
+> node --test tests/*.test.js
+
+✔ health reports configured without leaking key (22.2372ms)
+✔ translate returns clean English and note (12.4831ms)
+✔ translate rejects Chinese in english field (4.2068ms)
+✔ yue-translate accepts Cantonese with jyutping (5.2343ms)
+✔ yue-translate rejects non-Chinese cantonese (4.5091ms)
+✔ reply cleans vocab and drops invalid terms (4.4133ms)
+✔ yue-reply keeps Cantonese vocab with jyutping (4.426ms)
+✔ enrich term mode returns card (1.2344ms)
+✔ enrich example mode returns zh and cantonese (1.6286ms)
+✔ empty input rejected (1.4666ms)
+✔ overlong input rejected (1.0863ms)
+✔ cross-site request rejected (0.9596ms)
+✔ missing user header rejected (0.8386ms)
+✔ missing key returns 503 (0.8394ms)
+✔ truncated AI output rejected (4.2837ms)
+✔ upstream 402 surfaces balance message (3.3804ms)
+✔ key never appears in any response (3.3534ms)
+✔ listening allows Cantonese when a turn is yue (1.4927ms)
+✔ listening rejects Chinese for English-only turns (1.0278ms)
+✔ translate passes whitelisted pattern and why (3.5399ms)
+✔ translate drops unknown pattern and clears why (2.8602ms)
+✔ yue-translate keeps mandarin pattern (2.9029ms)
+✔ translate 命中预置场景 (265.5441ms)
+✔ translate 纯英语仅轻度整理 (258.7244ms)
+✔ translate 未命中中文走离线粗译 (263.7827ms)
+✔ CJK 区间端点仍判定为中文 (258.7069ms)
+✔ yue-translate 命中带粤拼 (260.0167ms)
+✔ yue-translate 未命中返回原句 (261.4034ms)
+✔ reply 与 yue-reply 命中带生词 (526.4502ms)
+✔ reply 未命中有兜底 (259.372ms)
+✔ listening 按语种选角色 (258.9814ms)
+✔ enrich term 命中与兜底 (525.7762ms)
+✔ enrich example 命中场景 (261.3937ms)
+✔ memory-append 累计与跨天压缩 (1066.5283ms)
+✔ profile-refresh 返回画像 md (265.3101ms)
+✔ DEMO_EXAMPLES 全部命中预置场景 (1820.8777ms)
+✔ 不支持的 action 抛错 (262.8277ms)
+✔ demo translate 蹩脚英语标逐字直译 (262.5344ms)
+✔ demo reply 蹩脚整理句的生词贴合整理句 (262.1347ms)
+✔ demo translate 纯中文不标习惯 (261.5046ms)
+✔ demo yue-translate 普通话源标 mandarin (264.4221ms)
+✔ referencesPast detects temporal expressions (0.9214ms)
+✔ appendTurn stores today and builds profile after three turns (33.5093ms)
+✔ day rollover compresses yesterday into archival memory (12.7314ms)
+✔ recall finds yesterday compressed memory on past reference (12.8197ms)
+✔ recall falls back to keyword match when no date word (10.0586ms)
+✔ contextFor prioritizes today and exposes memoryUsed (4.5011ms)
+✔ api memory-append then memory-state then reply carries memoryUsed (24.8985ms)
+✔ cleanPattern whitelists per language (0.6331ms)
+✔ eligiblePair skips pure Chinese to English and identical text (0.1979ms)
+✔ makeQuiz offers source and corrected with one correct (1.4384ms)
+✔ orderPairs prioritizes wrong and due, caps limit (0.1843ms)
+✔ gradePair schedules sooner after wrong and grows streak (0.1882ms)
+✔ habitTop ranks patterns and falls back to all time (0.2388ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8046.4754

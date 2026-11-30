@@ -118,6 +118,12 @@ test('demo translate 蹩脚英语标逐字直译', async () => {
   const r = await demoHandle('translate', { text: 'I very like drink hot coffee.' });
   assert.equal(r.pattern, 'literal');
   assert.ok(r.patternWhy);
+  assert.equal(r.english, 'I really like drinking hot coffee.');
+});
+
+test('demo reply 蹩脚整理句的生词贴合整理句', async () => {
+  const r = await demoHandle('reply', { text: 'I really like drinking hot coffee.' });
+  assert.deepEqual(r.vocab.map(v => v.term), ['really like', 'hot coffee']);
 });
 
 test('demo translate 纯中文不标习惯', async () => {

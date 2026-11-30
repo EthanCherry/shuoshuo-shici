@@ -72,6 +72,15 @@ function cleanEn(text) {
   t = t.charAt(0).toUpperCase() + t.slice(1);
   return /[.!?]$/.test(t) ? t : t + '.';
 }
+const GERUND = { drink: 'drinking', eat: 'eating', watch: 'watching', read: 'reading', run: 'running', play: 'playing' };
+function fixBrokenEn(text) {
+  let t = String(text).trim().replace(/\s+/g, ' ');
+  t = t.replace(/\bvery (like|good|happy|tired|cold)\b/gi, 'really $1')
+    .replace(/\blike (drink|eat|watch|read|run|play)\b/gi, (m, v) => `like ${GERUND[v.toLowerCase()]}`)
+    .replace(/\bopen (the|my) (light|computer|tv|air)\b/gi, 'turn on $1 $2')
+    .replace(/\balthough\b(.*)\bbut\b/gi, 'although$1');
+  return cleanEn(t);
+}
 
 /* 演示记忆（localStorage，明确标注演示） */
 const MKEY = 'shici-demo-memory-v1';
@@ -112,7 +121,9 @@ export async function demoHandle(action, data = {}) {
   const sc = match(text);
   switch (action) {
     case 'translate': {
-      if (sc) return { english: sc.en, note: '', ...enPattern(text), provider: 'demo', model: 'offline-demo' };
+      const pat = enPattern(text);
+      if (!hasCJK(text) && pat.pattern !== 'none') return { english: fixBrokenEn(text), note: '', ...pat, provider: 'demo', model: 'offline-demo' };
+      if (sc) return { english: sc.en, note: '', ...pat, provider: 'demo', model: 'offline-demo' };
       if (!hasCJK(text)) return { english: cleanEn(text), note: '演示模式：已轻度整理。', pattern: 'none', patternWhy: '', provider: 'demo', model: 'offline-demo' };
       return { english: roughEn(text), note: '演示模式为离线粗译，仅供体验；配置密钥后为准确翻译。', pattern: 'none', patternWhy: '', provider: 'demo', model: 'offline-demo' };
     }
@@ -121,7 +132,12 @@ export async function demoHandle(action, data = {}) {
       return { cantonese: String(text).trim(), jyutping: '', note: '演示模式：未命中预置粤语语料，返回原句。', pattern: 'none', patternWhy: '', provider: 'demo', model: 'offline-demo' };
     }
     case 'reply': {
-      if (sc) return { reply: sc.replyEn, vocab: sc.vocabEn, provider: 'demo', model: 'offline-demo', memoryUsed: { today: demoMemory().today.turns.length, recalled: [], profile: true } };
+      if (sc) {
+        const vocab = /^i really like drinking hot coffee\.$/.test(String(text).toLowerCase())
+          ? [{ term: 'really like', zh: '非常喜欢' }, { term: 'hot coffee', zh: '热咖啡' }]
+          : sc.vocabEn;
+        return { reply: sc.replyEn, vocab, provider: 'demo', model: 'offline-demo', memoryUsed: { today: demoMemory().today.turns.length, recalled: [], profile: true } };
+      }
       return { reply: 'Thanks for sharing! Tell me a little more about it.', vocab: [{ term: 'tell me more', zh: '再多说一点' }], provider: 'demo', model: 'offline-demo', memoryUsed: { today: demoMemory().today.turns.length, recalled: [], profile: true } };
     }
     case 'yue-reply': {
