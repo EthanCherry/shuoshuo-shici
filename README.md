@@ -1,9 +1,39 @@
 # 说说拾词 · 粤语 / 英语双语对话练习 + 词汇积累
 
-把「说说英语」（AI 口语对话）与「拾词」（查词 / 生词积累）融合成一个连贯系统：**首屏即对话练习**，长按说话或打字，AI 帮你把想说的话整理成地道英语或粤语口语，回复中值得学的词一键收进生词本，并在复习里反复遇见。
+**敢说蹩脚，就改地道——还让你不再犯第二次。** 把「说说英语」（AI 口语对话）与「拾词」（查词 / 生词积累）融合成一个连贯系统：首屏即对话，容忍中英夹杂与粤语口语，整理成自然口语（粤语附粤拼）并经你确认才发送；回复里值得学的词一键攒下；你的蹩脚原句自动入错句本，变成复习考题与"中式习惯"档案。
 
-- 在线演示（公开、免登录、无需密钥）：<https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone>
-- 参赛：2026 Qoder 高校创造力大赛 · **StudyHack 学习科研**赛道
+## 30 秒体验（公开 · 免登录 · 免密钥）
+
+<https://shuoshuo-shici-vvz7h1hk1z1.qoder.zone>
+
+点示例「蹩脚英语」→「整理表达」→ 勾选发送 → 复习页切「错句回放」，用你自己的原句做二选一。
+
+![首屏：对话 + 演示横幅 + 示例](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/01-home-demo.png)
+![整理确认：地道表达 + 习惯标签](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/02-confirm-en.png)
+
+## 核心机制：纠错闭环
+
+```
+你的原句    I very like drink hot coffee.
+整理后      I really like drinking hot coffee.
+习惯标签    逐字直译 · 英语不说 very like，换 really like 或 love。
+发送之后    原句入错句本 → 足迹"近 7 天中式习惯 Top3" → 复习"错句回放"二选一
+答错        10 分钟后重考；答对间隔 1 / 3 / 7 / 14 / 30 天递增
+```
+
+![错句回放：答后揭示习惯、解释与你的原句](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/09-process-pair-reveal.png)
+![足迹：中式习惯档案](https://raw.githubusercontent.com/EthanCherry/shuoshuo-shici/main/docs/screenshots/07-habit-top3.png)
+
+## 评审速览（参赛凭证）
+
+| 想看什么 | 在哪看 |
+| --- | --- |
+| 参赛赛道 | 2026 Qoder 高校创造力大赛 · **StudyHack 学习科研** |
+| 开发与部署 | Qoder CN 开发、Qoder Sites 部署；过程见 [提交历史](https://github.com/EthanCherry/shuoshuo-shici/commits/main) |
+| 质量凭证 | node:test **54 项全过**（接口安全 / 记忆 / 演示引擎 / 错句闭环），[测试日志](https://github.com/EthanCherry/shuoshuo-shici/blob/main/docs/evidence/tests-54-pass.txt)；本地 `npm test` 可复跑 |
+| 界面凭证 | [docs/screenshots/](https://github.com/EthanCherry/shuoshuo-shici/tree/main/docs/screenshots)：8 张作品 + 2 张过程 |
+| 作品帖五部分 | [docs/CONTEST-POST.md](https://github.com/EthanCherry/shuoshuo-shici/blob/main/docs/CONTEST-POST.md) |
+| 原创性 | 融合自作者两个自有原型（见"来源说明"）；社区调研只借"痛点→机制"思路，不抄代码 / 界面 / 文案 |
 
 ## 功能亮点
 
@@ -15,7 +45,7 @@
 - **回听生成**：把最近若干轮已确认对话编成双人练习脚本，供反复听练。
 - **跟读参考**：提供文字匹配度参考（**非真实发音评分**，音素级评分留占位，见"已知限制"）。
 
-## 两种运行形态
+## 两种运行形态与 LLM 能力
 
 | 形态 | 地址 | AI 来源 | 适用 |
 | --- | --- | --- | --- |
@@ -23,6 +53,8 @@
 | 局域网真实版 | 本机 `http://localhost:4173` + 同 Wi-Fi 手机地址 | DeepSeek（密钥仅存服务端） | 日常真实练习 |
 
 前端启动时仅在本机 / 局域网网段探测 `/api/health`：密钥已配置走真实 AI，否则（含公网静态托管）自动降级演示模式，保证公网控制台 0 报错。
+
+**LLM 能力（局域网真实版均由 DeepSeek 生成）**：英语整理（含中式习惯标签）、粤语整理（粤拼 + 习惯标签）、双语回复与生词推荐、查词补全（释义 / 例句 / 粤语口语）、回听脚本、跨天记忆压缩与谈吐画像；公网演示以同接口形状的离线引擎替代，界面标注"演示模式"。
 
 ## 快速开始（局域网真实版）
 
@@ -51,13 +83,22 @@ npm test
 
 不配密钥直接 `npm start` 也可以：会自动进入演示模式体验完整流程。
 
-## 目录结构
+## 架构一览
+
+```
+长按 / 打字（中英夹杂 · 粤语）
+  → 整理：DeepSeek → 自然口语 + 粤拼 + 习惯标签
+  → 你确认 → 发送 → 双语回复 + 生词推荐（一键攒词）
+  → 分层记忆：今日全量 / 跨天压缩 / 过去回溯 / 画像
+  → 错句本：原句 ≠ 整理句 → 习惯 Top3 + 错句回放测验（间隔重排）
+```
 
 ```
 public/            静态前端（同时是 Qoder Sites 部署产物）
   index.html       单页应用入口
   app.js           交互主逻辑（对话/查词/复习/记忆面板）
   demo.mjs         无密钥离线演示引擎（预置语料 + 演示记忆）
+  quiz.mjs         错句闭环纯逻辑（浏览器与测试共用）
   style.css        灰石 + 沙色设计系统（消费 Sites --site-* 变量）
   corpus.js 等     语料库 / 模板 / 匹配引擎
   dict/            离线词典分片（含 LICENSE.txt）
@@ -72,7 +113,6 @@ docs/MEMORY.md     记忆系统设计说明
 
 - 前端：原生 HTML / CSS / ES Modules，无框架、无构建步骤。
 - 后端：Node 原生 `http`；DeepSeek `deepseek-flash`（`thinking: disabled` + `response_format: json_object`），服务端限流与输出校验。
-- LLM 能力（局域网真实版均由 DeepSeek 生成）：英语整理（含中式习惯标签）、粤语整理（粤拼 + 习惯标签）、双语回复与生词推荐、查词补全（释义 / 例句 / 粤语口语）、回听脚本、跨天记忆压缩与谈吐画像；公网演示以同接口形状的离线引擎替代，界面标注"演示模式"。
 - 语音：浏览器 Web Speech API（ASR / TTS）；粤语识别依赖设备支持 zh-HK。
 - 托管：Qoder Sites 静态部署（公网演示）；局域网自托管（真实 AI）。
 
