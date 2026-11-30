@@ -72,6 +72,7 @@ docs/MEMORY.md     记忆系统设计说明
 
 - 前端：原生 HTML / CSS / ES Modules，无框架、无构建步骤。
 - 后端：Node 原生 `http`；DeepSeek `deepseek-flash`（`thinking: disabled` + `response_format: json_object`），服务端限流与输出校验。
+- LLM 能力（局域网真实版均由 DeepSeek 生成）：英语整理（含中式习惯标签）、粤语整理（粤拼 + 习惯标签）、双语回复与生词推荐、查词补全（释义 / 例句 / 粤语口语）、回听脚本、跨天记忆压缩与谈吐画像；公网演示以同接口形状的离线引擎替代，界面标注"演示模式"。
 - 语音：浏览器 Web Speech API（ASR / TTS）；粤语识别依赖设备支持 zh-HK。
 - 托管：Qoder Sites 静态部署（公网演示）；局域网自托管（真实 AI）。
 
